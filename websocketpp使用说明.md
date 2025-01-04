@@ -1,6 +1,3 @@
-# websocketpp
-
-
 
 ## Install
 
